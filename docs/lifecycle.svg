@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8b95a7"/></marker></defs>
+  <rect width="960" height="330" rx="14" fill="#0f1420"/>
+  <text x="32" y="44" fill="#e6ebf2" font-size="20" font-weight="600">Lifecycle of one position</text>
+  <text x="32" y="68" fill="#8b95a7" font-size="13">A directional trade: enter directly behind the trigger, exit later on our own</text>
+  <path d="M60,170 L910,170" stroke="#3a4762" stroke-width="2" marker-end="url(#a)"/>
+  <text x="900" y="198" fill="#8b95a7" font-size="12" text-anchor="end">time</text>
+  <g font-size="13">
+    <circle cx="140" cy="170" r="9" fill="#222c3f" stroke="#8b95a7"/>
+    <text x="140" y="130" fill="#e6ebf2" text-anchor="middle" font-weight="600">User buy</text>
+    <text x="140" y="112" fill="#8b95a7" text-anchor="middle" font-size="12">trigger</text>
+    <circle cx="210" cy="170" r="9" fill="#132a26" stroke="#2f7d6b"/>
+    <text x="236" y="216" fill="#7fd1bb" text-anchor="middle" font-weight="600">Our buy</text>
+    <text x="236" y="236" fill="#8b95a7" text-anchor="middle" font-size="12">same bundle, directly behind</text>
+    <rect x="300" y="150" width="440" height="40" rx="8" fill="#151b28" stroke="#2c3850" stroke-dasharray="4 4"/>
+    <text x="520" y="175" fill="#8b95a7" text-anchor="middle" font-size="12.5">short holding period · market moves on its own · no action around other users</text>
+    <circle cx="800" cy="170" r="9" fill="#132a26" stroke="#2f7d6b"/>
+    <text x="800" y="130" fill="#7fd1bb" text-anchor="middle" font-weight="600">Our exit</text>
+    <text x="800" y="112" fill="#8b95a7" text-anchor="middle" font-size="12">independent transaction</text>
+  </g>
+  <text x="32" y="286" fill="#8b95a7" font-size="12.5">Entry and exit are never in the same bundle and never bracket another user's transaction.</text>
+  <text x="32" y="306" fill="#8b95a7" font-size="12.5">The exit is an ordinary transaction and does not use forwarded order flow.</text>
+</svg>

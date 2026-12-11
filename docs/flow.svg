@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8b95a7"/></marker>
+  </defs>
+  <rect width="960" height="470" rx="14" fill="#0f1420"/>
+  <text x="32" y="44" fill="#e6ebf2" font-size="20" font-weight="600">How one backrun works</text>
+  <text x="32" y="68" fill="#8b95a7" font-size="13">One trigger, one record, one bundle: the user's transaction first, our trade directly behind it</text>
+
+  <g font-size="13">
+    <rect x="32" y="120" width="170" height="84" rx="10" fill="#18202f" stroke="#2c3850"/>
+    <text x="117" y="154" fill="#e6ebf2" text-anchor="middle" font-weight="600">User transaction</text>
+    <text x="117" y="176" fill="#8b95a7" text-anchor="middle">e.g. a buy on pump.fun</text>
+
+    <rect x="242" y="120" width="170" height="84" rx="10" fill="#18202f" stroke="#2c3850"/>
+    <text x="327" y="154" fill="#e6ebf2" text-anchor="middle" font-weight="600">Harmonic</text>
+    <text x="327" y="176" fill="#8b95a7" text-anchor="middle">forwards before execution</text>
+
+    <rect x="452" y="120" width="190" height="84" rx="10" fill="#18202f" stroke="#2c3850"/>
+    <text x="547" y="148" fill="#e6ebf2" text-anchor="middle" font-weight="600">Our searcher</text>
+    <text x="547" y="170" fill="#8b95a7" text-anchor="middle">eligibility checks</text>
+    <text x="547" y="188" fill="#8b95a7" text-anchor="middle">before anything is sent</text>
+
+    <rect x="682" y="120" width="246" height="84" rx="10" fill="#132a26" stroke="#2f7d6b"/>
+    <text x="805" y="148" fill="#e6ebf2" text-anchor="middle" font-weight="600">Compliance record</text>
+    <text x="805" y="170" fill="#7fd1bb" text-anchor="middle" font-size="12">filed first, naming the</text>
+    <text x="805" y="188" fill="#7fd1bb" text-anchor="middle" font-size="12">transaction we trade behind</text>
+
+    <path d="M202,162 L238,162" stroke="#8b95a7" stroke-width="1.6" marker-end="url(#a)"/>
+    <path d="M412,162 L448,162" stroke="#8b95a7" stroke-width="1.6" marker-end="url(#a)"/>
+    <path d="M642,162 L678,162" stroke="#8b95a7" stroke-width="1.6" marker-end="url(#a)"/>
+    <path d="M805,204 L805,246" stroke="#8b95a7" stroke-width="1.6" marker-end="url(#a)"/>
+
+    <rect x="562" y="250" width="366" height="122" rx="10" fill="#18202f" stroke="#2c3850"/>
+    <text x="745" y="278" fill="#e6ebf2" text-anchor="middle" font-weight="600">Backrun bundle (all or nothing)</text>
+    <rect x="590" y="294" width="310" height="28" rx="6" fill="#222c3f" stroke="#3a4762"/>
+    <text x="606" y="313" fill="#e6ebf2">1 · User transaction (unchanged)</text>
+    <rect x="590" y="330" width="310" height="28" rx="6" fill="#132a26" stroke="#2f7d6b"/>
+    <text x="606" y="349" fill="#7fd1bb">2 · Our buy, directly behind it</text>
+
+    <path d="M562,311 L466,311" stroke="#8b95a7" stroke-width="1.6" marker-end="url(#a)"/>
+    <rect x="252" y="270" width="210" height="84" rx="10" fill="#18202f" stroke="#2c3850"/>
+    <text x="357" y="304" fill="#e6ebf2" text-anchor="middle" font-weight="600">Open auction</text>
+    <text x="357" y="326" fill="#8b95a7" text-anchor="middle">bid paid inside the block</text>
+    <path d="M252,311 L196,311" stroke="#8b95a7" stroke-width="1.6" marker-end="url(#a)"/>
+    <rect x="32" y="270" width="160" height="84" rx="10" fill="#18202f" stroke="#2c3850"/>
+    <text x="112" y="304" fill="#e6ebf2" text-anchor="middle" font-weight="600">Validator block</text>
+    <text x="112" y="326" fill="#8b95a7" text-anchor="middle">user executes first</text>
+  </g>
+  <text x="32" y="420" fill="#8b95a7" font-size="12.5">Our exit is a later, independent transaction. It is never bundled with, placed ahead of, or placed around any user transaction.</text>
+  <text x="32" y="442" fill="#8b95a7" font-size="12.5">If the user's transaction fails, the bundle does not land and nothing of ours executes.</text>
+</svg>
